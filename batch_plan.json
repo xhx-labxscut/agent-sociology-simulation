@@ -1,0 +1,2591 @@
+{
+  "n": 200,
+  "note": "每次只跑一个 session；run.py 的 --resume 保证可续跑",
+  "sessions": [
+    {
+      "id": "D1",
+      "provider": "deepseek",
+      "budget_min": 45,
+      "title": "出厂测试 + 现状偏见 + 雇佣替代（Horton 主线）",
+      "tasks": [
+        {
+          "id": "deepseek_dictator_",
+          "provider": "deepseek",
+          "experiment": "dictator",
+          "args": [
+            "--experiment",
+            "dictator",
+            "--results-dir",
+            "myruns/results"
+          ]
+        },
+        {
+          "id": "deepseek_ultimatum_offer20",
+          "provider": "deepseek",
+          "experiment": "ultimatum",
+          "args": [
+            "--experiment",
+            "ultimatum",
+            "--results-dir",
+            "myruns/results",
+            "--offer",
+            "20"
+          ]
+        },
+        {
+          "id": "deepseek_endowment_armowner",
+          "provider": "deepseek",
+          "experiment": "endowment",
+          "args": [
+            "--experiment",
+            "endowment",
+            "--results-dir",
+            "myruns/results",
+            "--arm",
+            "owner"
+          ]
+        },
+        {
+          "id": "deepseek_endowment_armbuyer",
+          "provider": "deepseek",
+          "experiment": "endowment",
+          "args": [
+            "--experiment",
+            "endowment",
+            "--results-dir",
+            "myruns/results",
+            "--arm",
+            "buyer"
+          ]
+        },
+        {
+          "id": "deepseek_snow_shovel_",
+          "provider": "deepseek",
+          "experiment": "snow_shovel",
+          "args": [
+            "--experiment",
+            "snow_shovel",
+            "--results-dir",
+            "myruns/results"
+          ]
+        },
+        {
+          "id": "deepseek_status_quo_sq70",
+          "provider": "deepseek",
+          "experiment": "status_quo",
+          "args": [
+            "--experiment",
+            "status_quo",
+            "--results-dir",
+            "myruns/results",
+            "--sq",
+            "70"
+          ]
+        },
+        {
+          "id": "deepseek_status_quo_sq60",
+          "provider": "deepseek",
+          "experiment": "status_quo",
+          "args": [
+            "--experiment",
+            "status_quo",
+            "--results-dir",
+            "myruns/results",
+            "--sq",
+            "60"
+          ]
+        },
+        {
+          "id": "deepseek_status_quo_sq50",
+          "provider": "deepseek",
+          "experiment": "status_quo",
+          "args": [
+            "--experiment",
+            "status_quo",
+            "--results-dir",
+            "myruns/results",
+            "--sq",
+            "50"
+          ]
+        },
+        {
+          "id": "deepseek_status_quo_sq30",
+          "provider": "deepseek",
+          "experiment": "status_quo",
+          "args": [
+            "--experiment",
+            "status_quo",
+            "--results-dir",
+            "myruns/results",
+            "--sq",
+            "30"
+          ]
+        },
+        {
+          "id": "deepseek_hiring_minwagenone_expask26",
+          "provider": "deepseek",
+          "experiment": "hiring",
+          "args": [
+            "--experiment",
+            "hiring",
+            "--results-dir",
+            "myruns/results",
+            "--minwage",
+            "none",
+            "--expask",
+            "26"
+          ]
+        },
+        {
+          "id": "deepseek_hiring_minwagenone_expask30",
+          "provider": "deepseek",
+          "experiment": "hiring",
+          "args": [
+            "--experiment",
+            "hiring",
+            "--results-dir",
+            "myruns/results",
+            "--minwage",
+            "none",
+            "--expask",
+            "30"
+          ]
+        },
+        {
+          "id": "deepseek_hiring_minwagenone_expask34",
+          "provider": "deepseek",
+          "experiment": "hiring",
+          "args": [
+            "--experiment",
+            "hiring",
+            "--results-dir",
+            "myruns/results",
+            "--minwage",
+            "none",
+            "--expask",
+            "34"
+          ]
+        },
+        {
+          "id": "deepseek_hiring_minwage30_expask26",
+          "provider": "deepseek",
+          "experiment": "hiring",
+          "args": [
+            "--experiment",
+            "hiring",
+            "--results-dir",
+            "myruns/results",
+            "--minwage",
+            "30",
+            "--expask",
+            "26"
+          ]
+        },
+        {
+          "id": "deepseek_hiring_minwage30_expask30",
+          "provider": "deepseek",
+          "experiment": "hiring",
+          "args": [
+            "--experiment",
+            "hiring",
+            "--results-dir",
+            "myruns/results",
+            "--minwage",
+            "30",
+            "--expask",
+            "30"
+          ]
+        },
+        {
+          "id": "deepseek_hiring_minwage30_expask34",
+          "provider": "deepseek",
+          "experiment": "hiring",
+          "args": [
+            "--experiment",
+            "hiring",
+            "--results-dir",
+            "myruns/results",
+            "--minwage",
+            "30",
+            "--expask",
+            "34"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "provider": "deepseek",
+      "budget_min": 60,
+      "title": "Oprea 四重模式 + 数学能力 persona（16 格）",
+      "tasks": [
+        {
+          "id": "deepseek_oprea_conditionlottery_cellgain_high",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea",
+            "--condition",
+            "lottery",
+            "--cell",
+            "gain_high"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionlottery_cellgain_low",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea",
+            "--condition",
+            "lottery",
+            "--cell",
+            "gain_low"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionlottery_cellloss_high",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea",
+            "--condition",
+            "lottery",
+            "--cell",
+            "loss_high"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionlottery_cellloss_low",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea",
+            "--condition",
+            "lottery",
+            "--cell",
+            "loss_low"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellgain_high",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_high"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellgain_low",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_low"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellloss_high",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_high"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellloss_low",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_low"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionlottery_cellgain_high_mathstrong",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "gain_high",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionlottery_cellgain_low_mathstrong",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "gain_low",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionlottery_cellloss_high_mathstrong",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "loss_high",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionlottery_cellloss_low_mathstrong",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "loss_low",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellgain_high_mathstrong",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_high",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellgain_low_mathstrong",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_low",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellloss_high_mathstrong",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_high",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellloss_low_mathstrong",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_low",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionlottery_cellgain_high_mathweak",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "gain_high",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionlottery_cellgain_low_mathweak",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "gain_low",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionlottery_cellloss_high_mathweak",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "loss_high",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionlottery_cellloss_low_mathweak",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "loss_low",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellgain_high_mathweak",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_high",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellgain_low_mathweak",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_low",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellloss_high_mathweak",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_high",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellloss_low_mathweak",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_low",
+            "--math",
+            "weak"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "provider": "deepseek",
+      "budget_min": 60,
+      "title": "自愿公共品 + 利差交易者 + 出口商结汇",
+      "tasks": [
+        {
+          "id": "deepseek_volunteering_paramshauert_scenarioc_dom",
+          "provider": "deepseek",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_volunteering",
+            "--params",
+            "hauert",
+            "--scenario",
+            "c_dom"
+          ]
+        },
+        {
+          "id": "deepseek_volunteering_paramshauert_scenariod_dom",
+          "provider": "deepseek",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_volunteering",
+            "--params",
+            "hauert",
+            "--scenario",
+            "d_dom"
+          ]
+        },
+        {
+          "id": "deepseek_volunteering_paramshauert_scenariol_dom",
+          "provider": "deepseek",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_volunteering",
+            "--params",
+            "hauert",
+            "--scenario",
+            "l_dom"
+          ]
+        },
+        {
+          "id": "deepseek_volunteering_paramshauert_scenarionoinfo",
+          "provider": "deepseek",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_volunteering",
+            "--params",
+            "hauert",
+            "--scenario",
+            "noinfo"
+          ]
+        },
+        {
+          "id": "deepseek_volunteering_paramssemmann_scenarioc_dom",
+          "provider": "deepseek",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_volunteering",
+            "--params",
+            "semmann",
+            "--scenario",
+            "c_dom"
+          ]
+        },
+        {
+          "id": "deepseek_volunteering_paramssemmann_scenariod_dom",
+          "provider": "deepseek",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_volunteering",
+            "--params",
+            "semmann",
+            "--scenario",
+            "d_dom"
+          ]
+        },
+        {
+          "id": "deepseek_volunteering_paramssemmann_scenariol_dom",
+          "provider": "deepseek",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_volunteering",
+            "--params",
+            "semmann",
+            "--scenario",
+            "l_dom"
+          ]
+        },
+        {
+          "id": "deepseek_volunteering_paramssemmann_scenarionoinfo",
+          "provider": "deepseek",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_volunteering",
+            "--params",
+            "semmann",
+            "--scenario",
+            "noinfo"
+          ]
+        },
+        {
+          "id": "deepseek_carry_spreadinv_vollow_controlnone",
+          "provider": "deepseek",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_carry",
+            "--spread",
+            "inv",
+            "--vol",
+            "low",
+            "--control",
+            "none"
+          ]
+        },
+        {
+          "id": "deepseek_carry_spreadinv_vollow_controlcontrolled",
+          "provider": "deepseek",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_carry",
+            "--spread",
+            "inv",
+            "--vol",
+            "low",
+            "--control",
+            "controlled"
+          ]
+        },
+        {
+          "id": "deepseek_carry_spreadinv_volhigh_controlnone",
+          "provider": "deepseek",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_carry",
+            "--spread",
+            "inv",
+            "--vol",
+            "high",
+            "--control",
+            "none"
+          ]
+        },
+        {
+          "id": "deepseek_carry_spreadinv_volhigh_controlcontrolled",
+          "provider": "deepseek",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_carry",
+            "--spread",
+            "inv",
+            "--vol",
+            "high",
+            "--control",
+            "controlled"
+          ]
+        },
+        {
+          "id": "deepseek_carry_spreadpos_vollow_controlnone",
+          "provider": "deepseek",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_carry",
+            "--spread",
+            "pos",
+            "--vol",
+            "low",
+            "--control",
+            "none"
+          ]
+        },
+        {
+          "id": "deepseek_carry_spreadpos_vollow_controlcontrolled",
+          "provider": "deepseek",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_carry",
+            "--spread",
+            "pos",
+            "--vol",
+            "low",
+            "--control",
+            "controlled"
+          ]
+        },
+        {
+          "id": "deepseek_carry_spreadpos_volhigh_controlnone",
+          "provider": "deepseek",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_carry",
+            "--spread",
+            "pos",
+            "--vol",
+            "high",
+            "--control",
+            "none"
+          ]
+        },
+        {
+          "id": "deepseek_carry_spreadpos_volhigh_controlcontrolled",
+          "provider": "deepseek",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_carry",
+            "--spread",
+            "pos",
+            "--vol",
+            "high",
+            "--control",
+            "controlled"
+          ]
+        },
+        {
+          "id": "deepseek_settle_appapp_spreadinv_dxydown",
+          "provider": "deepseek",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_settle",
+            "--app",
+            "app",
+            "--spread",
+            "inv",
+            "--dxy",
+            "down"
+          ]
+        },
+        {
+          "id": "deepseek_settle_appapp_spreadinv_dxyup",
+          "provider": "deepseek",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_settle",
+            "--app",
+            "app",
+            "--spread",
+            "inv",
+            "--dxy",
+            "up"
+          ]
+        },
+        {
+          "id": "deepseek_settle_appapp_spreadpos_dxydown",
+          "provider": "deepseek",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_settle",
+            "--app",
+            "app",
+            "--spread",
+            "pos",
+            "--dxy",
+            "down"
+          ]
+        },
+        {
+          "id": "deepseek_settle_appapp_spreadpos_dxyup",
+          "provider": "deepseek",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_settle",
+            "--app",
+            "app",
+            "--spread",
+            "pos",
+            "--dxy",
+            "up"
+          ]
+        },
+        {
+          "id": "deepseek_settle_appdep_spreadinv_dxydown",
+          "provider": "deepseek",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_settle",
+            "--app",
+            "dep",
+            "--spread",
+            "inv",
+            "--dxy",
+            "down"
+          ]
+        },
+        {
+          "id": "deepseek_settle_appdep_spreadinv_dxyup",
+          "provider": "deepseek",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_settle",
+            "--app",
+            "dep",
+            "--spread",
+            "inv",
+            "--dxy",
+            "up"
+          ]
+        },
+        {
+          "id": "deepseek_settle_appdep_spreadpos_dxydown",
+          "provider": "deepseek",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_settle",
+            "--app",
+            "dep",
+            "--spread",
+            "pos",
+            "--dxy",
+            "down"
+          ]
+        },
+        {
+          "id": "deepseek_settle_appdep_spreadpos_dxyup",
+          "provider": "deepseek",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_settle",
+            "--app",
+            "dep",
+            "--spread",
+            "pos",
+            "--dxy",
+            "up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "provider": "deepseek",
+      "budget_min": 45,
+      "title": "央行中间价 + 禀赋无锚变体 + 奖金 47 检验",
+      "tasks": [
+        {
+          "id": "deepseek_fixing_closeup_basketup_cfixnone",
+          "provider": "deepseek",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_fixing",
+            "--close",
+            "up",
+            "--basket",
+            "up",
+            "--cfix",
+            "none"
+          ]
+        },
+        {
+          "id": "deepseek_fixing_closeup_basketup_cfixactive",
+          "provider": "deepseek",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_fixing",
+            "--close",
+            "up",
+            "--basket",
+            "up",
+            "--cfix",
+            "active"
+          ]
+        },
+        {
+          "id": "deepseek_fixing_closeup_basketdown_cfixnone",
+          "provider": "deepseek",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_fixing",
+            "--close",
+            "up",
+            "--basket",
+            "down",
+            "--cfix",
+            "none"
+          ]
+        },
+        {
+          "id": "deepseek_fixing_closeup_basketdown_cfixactive",
+          "provider": "deepseek",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_fixing",
+            "--close",
+            "up",
+            "--basket",
+            "down",
+            "--cfix",
+            "active"
+          ]
+        },
+        {
+          "id": "deepseek_fixing_closedown_basketup_cfixnone",
+          "provider": "deepseek",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_fixing",
+            "--close",
+            "down",
+            "--basket",
+            "up",
+            "--cfix",
+            "none"
+          ]
+        },
+        {
+          "id": "deepseek_fixing_closedown_basketup_cfixactive",
+          "provider": "deepseek",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_fixing",
+            "--close",
+            "down",
+            "--basket",
+            "up",
+            "--cfix",
+            "active"
+          ]
+        },
+        {
+          "id": "deepseek_fixing_closedown_basketdown_cfixnone",
+          "provider": "deepseek",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_fixing",
+            "--close",
+            "down",
+            "--basket",
+            "down",
+            "--cfix",
+            "none"
+          ]
+        },
+        {
+          "id": "deepseek_fixing_closedown_basketdown_cfixactive",
+          "provider": "deepseek",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_fixing",
+            "--close",
+            "down",
+            "--basket",
+            "down",
+            "--cfix",
+            "active"
+          ]
+        },
+        {
+          "id": "deepseek_endowment_variantnoanchor_armowner",
+          "provider": "deepseek",
+          "experiment": "endowment",
+          "args": [
+            "--experiment",
+            "endowment",
+            "--results-dir",
+            "myruns/results_noanchor",
+            "--variant",
+            "noanchor",
+            "--arm",
+            "owner"
+          ]
+        },
+        {
+          "id": "deepseek_endowment_variantnoanchor_armbuyer",
+          "provider": "deepseek",
+          "experiment": "endowment",
+          "args": [
+            "--experiment",
+            "endowment",
+            "--results-dir",
+            "myruns/results_noanchor",
+            "--variant",
+            "noanchor",
+            "--arm",
+            "buyer"
+          ]
+        },
+        {
+          "id": "deepseek_endowment_variantnoanchor_armchooser",
+          "provider": "deepseek",
+          "experiment": "endowment",
+          "args": [
+            "--experiment",
+            "endowment",
+            "--results-dir",
+            "myruns/results_noanchor",
+            "--variant",
+            "noanchor",
+            "--arm",
+            "chooser"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellgain_high_prize47",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_prize47",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_high",
+            "--prize",
+            "47"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellgain_low_prize47",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_prize47",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_low",
+            "--prize",
+            "47"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellloss_high_prize47",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_prize47",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_high",
+            "--prize",
+            "47"
+          ]
+        },
+        {
+          "id": "deepseek_oprea_conditionmirror_cellloss_low_prize47",
+          "provider": "deepseek",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_oprea_prize47",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_low",
+            "--prize",
+            "47"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G1",
+      "provider": "gemini",
+      "budget_min": 110,
+      "gap": 6,
+      "title": "Gemini 复核 1/9：Horton 出厂测试 4 个（5 臂 / 1,000 次）",
+      "tasks": [
+        {
+          "id": "gemini_dictator_",
+          "provider": "gemini",
+          "experiment": "dictator",
+          "args": [
+            "--experiment",
+            "dictator",
+            "--results-dir",
+            "myruns/results_gemini"
+          ]
+        },
+        {
+          "id": "gemini_ultimatum_offer20",
+          "provider": "gemini",
+          "experiment": "ultimatum",
+          "args": [
+            "--experiment",
+            "ultimatum",
+            "--results-dir",
+            "myruns/results_gemini",
+            "--offer",
+            "20"
+          ]
+        },
+        {
+          "id": "gemini_endowment_armowner",
+          "provider": "gemini",
+          "experiment": "endowment",
+          "args": [
+            "--experiment",
+            "endowment",
+            "--results-dir",
+            "myruns/results_gemini",
+            "--arm",
+            "owner"
+          ]
+        },
+        {
+          "id": "gemini_endowment_armbuyer",
+          "provider": "gemini",
+          "experiment": "endowment",
+          "args": [
+            "--experiment",
+            "endowment",
+            "--results-dir",
+            "myruns/results_gemini",
+            "--arm",
+            "buyer"
+          ]
+        },
+        {
+          "id": "gemini_snow_shovel_",
+          "provider": "gemini",
+          "experiment": "snow_shovel",
+          "args": [
+            "--experiment",
+            "snow_shovel",
+            "--results-dir",
+            "myruns/results_gemini"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G2",
+      "provider": "gemini",
+      "budget_min": 110,
+      "gap": 6,
+      "title": "Gemini 复核 2/9：现状偏见 + 雇佣替代（10 臂 / 2,000 次）",
+      "tasks": [
+        {
+          "id": "gemini_status_quo_sq70",
+          "provider": "gemini",
+          "experiment": "status_quo",
+          "args": [
+            "--experiment",
+            "status_quo",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--sq",
+            "70"
+          ]
+        },
+        {
+          "id": "gemini_status_quo_sq60",
+          "provider": "gemini",
+          "experiment": "status_quo",
+          "args": [
+            "--experiment",
+            "status_quo",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--sq",
+            "60"
+          ]
+        },
+        {
+          "id": "gemini_status_quo_sq50",
+          "provider": "gemini",
+          "experiment": "status_quo",
+          "args": [
+            "--experiment",
+            "status_quo",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--sq",
+            "50"
+          ]
+        },
+        {
+          "id": "gemini_status_quo_sq30",
+          "provider": "gemini",
+          "experiment": "status_quo",
+          "args": [
+            "--experiment",
+            "status_quo",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--sq",
+            "30"
+          ]
+        },
+        {
+          "id": "gemini_hiring_minwagenone_expask26",
+          "provider": "gemini",
+          "experiment": "hiring",
+          "args": [
+            "--experiment",
+            "hiring",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--minwage",
+            "none",
+            "--expask",
+            "26"
+          ]
+        },
+        {
+          "id": "gemini_hiring_minwagenone_expask30",
+          "provider": "gemini",
+          "experiment": "hiring",
+          "args": [
+            "--experiment",
+            "hiring",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--minwage",
+            "none",
+            "--expask",
+            "30"
+          ]
+        },
+        {
+          "id": "gemini_hiring_minwagenone_expask34",
+          "provider": "gemini",
+          "experiment": "hiring",
+          "args": [
+            "--experiment",
+            "hiring",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--minwage",
+            "none",
+            "--expask",
+            "34"
+          ]
+        },
+        {
+          "id": "gemini_hiring_minwage30_expask26",
+          "provider": "gemini",
+          "experiment": "hiring",
+          "args": [
+            "--experiment",
+            "hiring",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--minwage",
+            "30",
+            "--expask",
+            "26"
+          ]
+        },
+        {
+          "id": "gemini_hiring_minwage30_expask30",
+          "provider": "gemini",
+          "experiment": "hiring",
+          "args": [
+            "--experiment",
+            "hiring",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--minwage",
+            "30",
+            "--expask",
+            "30"
+          ]
+        },
+        {
+          "id": "gemini_hiring_minwage30_expask34",
+          "provider": "gemini",
+          "experiment": "hiring",
+          "args": [
+            "--experiment",
+            "hiring",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--minwage",
+            "30",
+            "--expask",
+            "34"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G3",
+      "provider": "gemini",
+      "budget_min": 110,
+      "gap": 6,
+      "title": "Gemini 复核 3/9：Oprea 四重模式（8 臂 / 1,600 次）",
+      "tasks": [
+        {
+          "id": "gemini_oprea_conditionlottery_cellgain_high",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--condition",
+            "lottery",
+            "--cell",
+            "gain_high"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionlottery_cellgain_low",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--condition",
+            "lottery",
+            "--cell",
+            "gain_low"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionlottery_cellloss_high",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--condition",
+            "lottery",
+            "--cell",
+            "loss_high"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionlottery_cellloss_low",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--condition",
+            "lottery",
+            "--cell",
+            "loss_low"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellgain_high",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_high"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellgain_low",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_low"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellloss_high",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_high"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellloss_low",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_h3",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_low"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G4",
+      "provider": "gemini",
+      "budget_min": 110,
+      "gap": 6,
+      "title": "Gemini 复核 4/9：自愿公共品（8 臂 / 1,600 次）",
+      "tasks": [
+        {
+          "id": "gemini_volunteering_paramshauert_scenarioc_dom",
+          "provider": "gemini",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_gemini_volunteering",
+            "--params",
+            "hauert",
+            "--scenario",
+            "c_dom"
+          ]
+        },
+        {
+          "id": "gemini_volunteering_paramshauert_scenariod_dom",
+          "provider": "gemini",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_gemini_volunteering",
+            "--params",
+            "hauert",
+            "--scenario",
+            "d_dom"
+          ]
+        },
+        {
+          "id": "gemini_volunteering_paramshauert_scenariol_dom",
+          "provider": "gemini",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_gemini_volunteering",
+            "--params",
+            "hauert",
+            "--scenario",
+            "l_dom"
+          ]
+        },
+        {
+          "id": "gemini_volunteering_paramshauert_scenarionoinfo",
+          "provider": "gemini",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_gemini_volunteering",
+            "--params",
+            "hauert",
+            "--scenario",
+            "noinfo"
+          ]
+        },
+        {
+          "id": "gemini_volunteering_paramssemmann_scenarioc_dom",
+          "provider": "gemini",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_gemini_volunteering",
+            "--params",
+            "semmann",
+            "--scenario",
+            "c_dom"
+          ]
+        },
+        {
+          "id": "gemini_volunteering_paramssemmann_scenariod_dom",
+          "provider": "gemini",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_gemini_volunteering",
+            "--params",
+            "semmann",
+            "--scenario",
+            "d_dom"
+          ]
+        },
+        {
+          "id": "gemini_volunteering_paramssemmann_scenariol_dom",
+          "provider": "gemini",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_gemini_volunteering",
+            "--params",
+            "semmann",
+            "--scenario",
+            "l_dom"
+          ]
+        },
+        {
+          "id": "gemini_volunteering_paramssemmann_scenarionoinfo",
+          "provider": "gemini",
+          "experiment": "volunteering",
+          "args": [
+            "--experiment",
+            "volunteering",
+            "--results-dir",
+            "myruns/results_gemini_volunteering",
+            "--params",
+            "semmann",
+            "--scenario",
+            "noinfo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G5",
+      "provider": "gemini",
+      "budget_min": 110,
+      "gap": 6,
+      "title": "Gemini 复核 5/9：利差交易者（8 臂 / 1,600 次）",
+      "tasks": [
+        {
+          "id": "gemini_carry_spreadinv_vollow_controlnone",
+          "provider": "gemini",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_gemini_carry",
+            "--spread",
+            "inv",
+            "--vol",
+            "low",
+            "--control",
+            "none"
+          ]
+        },
+        {
+          "id": "gemini_carry_spreadinv_vollow_controlcontrolled",
+          "provider": "gemini",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_gemini_carry",
+            "--spread",
+            "inv",
+            "--vol",
+            "low",
+            "--control",
+            "controlled"
+          ]
+        },
+        {
+          "id": "gemini_carry_spreadinv_volhigh_controlnone",
+          "provider": "gemini",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_gemini_carry",
+            "--spread",
+            "inv",
+            "--vol",
+            "high",
+            "--control",
+            "none"
+          ]
+        },
+        {
+          "id": "gemini_carry_spreadinv_volhigh_controlcontrolled",
+          "provider": "gemini",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_gemini_carry",
+            "--spread",
+            "inv",
+            "--vol",
+            "high",
+            "--control",
+            "controlled"
+          ]
+        },
+        {
+          "id": "gemini_carry_spreadpos_vollow_controlnone",
+          "provider": "gemini",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_gemini_carry",
+            "--spread",
+            "pos",
+            "--vol",
+            "low",
+            "--control",
+            "none"
+          ]
+        },
+        {
+          "id": "gemini_carry_spreadpos_vollow_controlcontrolled",
+          "provider": "gemini",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_gemini_carry",
+            "--spread",
+            "pos",
+            "--vol",
+            "low",
+            "--control",
+            "controlled"
+          ]
+        },
+        {
+          "id": "gemini_carry_spreadpos_volhigh_controlnone",
+          "provider": "gemini",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_gemini_carry",
+            "--spread",
+            "pos",
+            "--vol",
+            "high",
+            "--control",
+            "none"
+          ]
+        },
+        {
+          "id": "gemini_carry_spreadpos_volhigh_controlcontrolled",
+          "provider": "gemini",
+          "experiment": "carry",
+          "args": [
+            "--experiment",
+            "carry",
+            "--results-dir",
+            "myruns/results_gemini_carry",
+            "--spread",
+            "pos",
+            "--vol",
+            "high",
+            "--control",
+            "controlled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G6",
+      "provider": "gemini",
+      "budget_min": 110,
+      "gap": 6,
+      "title": "Gemini 复核 6/9：出口商结汇（8 臂 / 1,600 次）",
+      "tasks": [
+        {
+          "id": "gemini_settle_appapp_spreadinv_dxydown",
+          "provider": "gemini",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_gemini_settle",
+            "--app",
+            "app",
+            "--spread",
+            "inv",
+            "--dxy",
+            "down"
+          ]
+        },
+        {
+          "id": "gemini_settle_appapp_spreadinv_dxyup",
+          "provider": "gemini",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_gemini_settle",
+            "--app",
+            "app",
+            "--spread",
+            "inv",
+            "--dxy",
+            "up"
+          ]
+        },
+        {
+          "id": "gemini_settle_appapp_spreadpos_dxydown",
+          "provider": "gemini",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_gemini_settle",
+            "--app",
+            "app",
+            "--spread",
+            "pos",
+            "--dxy",
+            "down"
+          ]
+        },
+        {
+          "id": "gemini_settle_appapp_spreadpos_dxyup",
+          "provider": "gemini",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_gemini_settle",
+            "--app",
+            "app",
+            "--spread",
+            "pos",
+            "--dxy",
+            "up"
+          ]
+        },
+        {
+          "id": "gemini_settle_appdep_spreadinv_dxydown",
+          "provider": "gemini",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_gemini_settle",
+            "--app",
+            "dep",
+            "--spread",
+            "inv",
+            "--dxy",
+            "down"
+          ]
+        },
+        {
+          "id": "gemini_settle_appdep_spreadinv_dxyup",
+          "provider": "gemini",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_gemini_settle",
+            "--app",
+            "dep",
+            "--spread",
+            "inv",
+            "--dxy",
+            "up"
+          ]
+        },
+        {
+          "id": "gemini_settle_appdep_spreadpos_dxydown",
+          "provider": "gemini",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_gemini_settle",
+            "--app",
+            "dep",
+            "--spread",
+            "pos",
+            "--dxy",
+            "down"
+          ]
+        },
+        {
+          "id": "gemini_settle_appdep_spreadpos_dxyup",
+          "provider": "gemini",
+          "experiment": "settle",
+          "args": [
+            "--experiment",
+            "settle",
+            "--results-dir",
+            "myruns/results_gemini_settle",
+            "--app",
+            "dep",
+            "--spread",
+            "pos",
+            "--dxy",
+            "up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G7",
+      "provider": "gemini",
+      "budget_min": 110,
+      "gap": 6,
+      "title": "Gemini 复核 7/9：央行中间价（8 臂 / 1,600 次）",
+      "tasks": [
+        {
+          "id": "gemini_fixing_closeup_basketup_cfixnone",
+          "provider": "gemini",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_gemini_fixing",
+            "--close",
+            "up",
+            "--basket",
+            "up",
+            "--cfix",
+            "none"
+          ]
+        },
+        {
+          "id": "gemini_fixing_closeup_basketup_cfixactive",
+          "provider": "gemini",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_gemini_fixing",
+            "--close",
+            "up",
+            "--basket",
+            "up",
+            "--cfix",
+            "active"
+          ]
+        },
+        {
+          "id": "gemini_fixing_closeup_basketdown_cfixnone",
+          "provider": "gemini",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_gemini_fixing",
+            "--close",
+            "up",
+            "--basket",
+            "down",
+            "--cfix",
+            "none"
+          ]
+        },
+        {
+          "id": "gemini_fixing_closeup_basketdown_cfixactive",
+          "provider": "gemini",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_gemini_fixing",
+            "--close",
+            "up",
+            "--basket",
+            "down",
+            "--cfix",
+            "active"
+          ]
+        },
+        {
+          "id": "gemini_fixing_closedown_basketup_cfixnone",
+          "provider": "gemini",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_gemini_fixing",
+            "--close",
+            "down",
+            "--basket",
+            "up",
+            "--cfix",
+            "none"
+          ]
+        },
+        {
+          "id": "gemini_fixing_closedown_basketup_cfixactive",
+          "provider": "gemini",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_gemini_fixing",
+            "--close",
+            "down",
+            "--basket",
+            "up",
+            "--cfix",
+            "active"
+          ]
+        },
+        {
+          "id": "gemini_fixing_closedown_basketdown_cfixnone",
+          "provider": "gemini",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_gemini_fixing",
+            "--close",
+            "down",
+            "--basket",
+            "down",
+            "--cfix",
+            "none"
+          ]
+        },
+        {
+          "id": "gemini_fixing_closedown_basketdown_cfixactive",
+          "provider": "gemini",
+          "experiment": "fixing",
+          "args": [
+            "--experiment",
+            "fixing",
+            "--results-dir",
+            "myruns/results_gemini_fixing",
+            "--close",
+            "down",
+            "--basket",
+            "down",
+            "--cfix",
+            "active"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G8",
+      "provider": "gemini",
+      "budget_min": 110,
+      "gap": 6,
+      "title": "Gemini 复核 8/9：变体（无锚 3 臂 + 奖金 47 四格 / 1,400 次）",
+      "tasks": [
+        {
+          "id": "gemini_endowment_variantnoanchor_armowner",
+          "provider": "gemini",
+          "experiment": "endowment",
+          "args": [
+            "--experiment",
+            "endowment",
+            "--results-dir",
+            "myruns/results_gemini_noanchor",
+            "--variant",
+            "noanchor",
+            "--arm",
+            "owner"
+          ]
+        },
+        {
+          "id": "gemini_endowment_variantnoanchor_armbuyer",
+          "provider": "gemini",
+          "experiment": "endowment",
+          "args": [
+            "--experiment",
+            "endowment",
+            "--results-dir",
+            "myruns/results_gemini_noanchor",
+            "--variant",
+            "noanchor",
+            "--arm",
+            "buyer"
+          ]
+        },
+        {
+          "id": "gemini_endowment_variantnoanchor_armchooser",
+          "provider": "gemini",
+          "experiment": "endowment",
+          "args": [
+            "--experiment",
+            "endowment",
+            "--results-dir",
+            "myruns/results_gemini_noanchor",
+            "--variant",
+            "noanchor",
+            "--arm",
+            "chooser"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellgain_high_prize47",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_prize47",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_high",
+            "--prize",
+            "47"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellgain_low_prize47",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_prize47",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_low",
+            "--prize",
+            "47"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellloss_high_prize47",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_prize47",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_high",
+            "--prize",
+            "47"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellloss_low_prize47",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_prize47",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_low",
+            "--prize",
+            "47"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G9",
+      "provider": "gemini",
+      "budget_min": 110,
+      "gap": 6,
+      "title": "Gemini 复核 9/9：数学能力 persona（16 臂 / 3,200 次，最后做）",
+      "tasks": [
+        {
+          "id": "gemini_oprea_conditionlottery_cellgain_high_mathstrong",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "gain_high",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionlottery_cellgain_low_mathstrong",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "gain_low",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionlottery_cellloss_high_mathstrong",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "loss_high",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionlottery_cellloss_low_mathstrong",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "loss_low",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellgain_high_mathstrong",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_high",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellgain_low_mathstrong",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_low",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellloss_high_mathstrong",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_high",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellloss_low_mathstrong",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_low",
+            "--math",
+            "strong"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionlottery_cellgain_high_mathweak",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "gain_high",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionlottery_cellgain_low_mathweak",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "gain_low",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionlottery_cellloss_high_mathweak",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "loss_high",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionlottery_cellloss_low_mathweak",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "lottery",
+            "--cell",
+            "loss_low",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellgain_high_mathweak",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_high",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellgain_low_mathweak",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "gain_low",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellloss_high_mathweak",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_high",
+            "--math",
+            "weak"
+          ]
+        },
+        {
+          "id": "gemini_oprea_conditionmirror_cellloss_low_mathweak",
+          "provider": "gemini",
+          "experiment": "oprea",
+          "args": [
+            "--experiment",
+            "oprea",
+            "--results-dir",
+            "myruns/results_gemini_oprea_math",
+            "--condition",
+            "mirror",
+            "--cell",
+            "loss_low",
+            "--math",
+            "weak"
+          ]
+        }
+      ]
+    }
+  ]
+}
