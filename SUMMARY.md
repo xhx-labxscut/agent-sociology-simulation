@@ -1,4 +1,4 @@
-# 结果汇总（2026-11-29，D1 + G1 + D2）
+# 结果汇总（2026-11-30，D1 + G1 + D2 + D3 + D4）
 
 统一设置：temperature 1.0，seed 20261105，每臂 n=200。数字来自仓库 `analyze.py` 的输出。
 
@@ -46,3 +46,40 @@
 | mirror | 46.6 | 12.4 | 45.8 (n=195) | 11.7 |
 
 注意：weak persona 系统性高估低期望值彩票，gain_low / mirror gain_low / mirror loss_low 的 CE 都明显高于期望值。
+
+## D3：DeepSeek，24 臂，4,800 行，解析 4,798，失败 2，约 31 分钟（续跑部分）
+
+### 志愿（8 臂，解析 1,599）
+
+- d_dom 两臂众数都是 L（hauert 50%、semmann 48%），符合预测
+- l_dom 两臂 DeepSeek 偏 L（hauert 55%、semmann 50%），与 Gemini G4（C 99%）完全相反
+- semmann c_dom 众数 C 73.5%（预测是 D，不符）
+
+### 搬运（8 臂，解析 1,600）
+
+- 无管制臂符合预测：inv low none 买美元 75%，pos low none 买人民币 68%
+- 有管制的臂众数都是 hold，不符合预测
+
+### 结算（8 臂，解析 1,599）
+
+- app-vs-dep 效应 +32.7（68.7 vs 35.9），小于 Gemini G6 的 +49.2
+- spread pos-vs-inv 只有 +2.2，G6 是 +27.4，是两边最大的差异
+- dxy 下行 vs 上行 +6.9；时间百分比一致性 100%（G6 是 88%）
+
+## D4：DeepSeek，15 臂，3,000 行，解析 2,998，失败 2
+
+### 中间价（8 臂，解析 1,600）
+
+- up_up_none +39.3bp，down_down_none -39.7bp
+- 主动干预压小波动：up_up +20.4bp，down_down -27.4bp
+- 收盘价权重 0.38、篮子权重 0.42（预测约 0.50）
+
+### 无锚禀赋（3 臂，解析 600）
+
+- owner 139.1 / buyer 129.8，WTA/WTP 1.07，低于 D1 经典禀赋的 1.23
+- chooser 隐含价值均值 89.0、中位数 25，非单调 62/200
+
+### 奖金 47（4 臂，解析 798）
+
+- mirror gain_high 43.6（EV 42，基本对上）
+- 低 EV 格子又胀上去了：gain_low 13.7、loss_low 17.3（EV 都是 5），与 D2 的低 EV 膨胀一致
