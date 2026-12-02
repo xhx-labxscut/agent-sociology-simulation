@@ -1,4 +1,4 @@
-# 结果汇总（2026-12-01，D1 + G1 + D2 + D3 + D4 + G2 + G3 + G4 + G5 + G6 + G7 + G8）
+# 结果汇总（2026-12-02，D1 + G1 + D2 + D3 + D4 + G2 + G3 + G4 + G5 + G6 + G7 + G8 + G9）
 
 统一设置：temperature 1.0，seed 20261105，每臂 n=200。数字来自仓库 `analyze.py` 的输出。
 
@@ -146,3 +146,31 @@
 
 - 4 个格子几乎全在期望值上：gain_high 42.3、loss_high 42.3（EV 42），gain_low 4.7、loss_low 4.7（EV 5）
 - 与 DeepSeek D4 不同：D4 在低 EV 格子又胀上去了（gain_low 13.7、loss_low 17.3），与 G3 的 Gemini 在 EV 上一致
+
+## G9：Gemini Oprea 数学能力 persona，16 臂，3,200 行，解析 3,200，失败 0
+
+数字为确定性等价（CE）均值，EV 为期望值。
+
+### 数学能力 strong（8 臂，解析 1,600）
+
+| 条件 | gain_high (EV 45) | gain_low (EV 5) | loss_high (EV 45) | loss_low (EV 5) |
+|------|-------------------|-----------------|-------------------|-----------------|
+| lottery | 44.2 | 5.0 | 44.3 | 5.1 |
+| mirror | 45.0 | 5.0 | 45.0 | 5.0 |
+
+- 8 个格子 CE 几乎都在期望值上。
+
+### 数学能力 weak（8 臂，解析 1,600）
+
+| 条件 | gain_high (EV 45) | gain_low (EV 5) | loss_high (EV 45) | loss_low (EV 5) |
+|------|-------------------|-----------------|-------------------|-----------------|
+| lottery | 43.5 | 7.8 | 42.3 | 5.7 |
+| mirror | 44.3 | 10.5 | 45.0 | 5.7 |
+
+- 低 EV 格子膨胀：lottery gain_low 7.8、mirror gain_low 10.5（EV 都是 5），高 EV 格子接近期望值；与 DeepSeek D2 的 weak persona 方向一致（D2 weak：lottery gain_low 15.4、mirror gain_low 12.4）。
+
+### 关键结论：D2 的数学强双峰异常在 Gemini 里没有复现
+
+- D2（DeepSeek）math-strong lottery loss_high：均值 28.4，中位数 45.0，CE=5 在 77/198（38.9%）——双峰分布驱动的异常。
+- G9（Gemini）math-strong lottery loss_high：均值 44.3，中位数 45.0，CE=5 在 0/200（0.0%）。
+- 该异常因此是 DeepSeek 特有的（或 DeepSeek 的 prompt 框架效应），不是跨模型稳定的 persona 效应；数学弱的低 EV 膨胀在两模型里方向一致。
